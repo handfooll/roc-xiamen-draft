@@ -27,8 +27,13 @@ const site = process.env.SITE_URL || ''; // e.g. https://example.com/ so chat ap
 const pdir = 'src/img/partners';
 const partners = existsSync(pdir) ? readdirSync(pdir).filter(f => /\.(webp|png|jpe?g|svg)$/i.test(f)).sort((a, b) => a.localeCompare(b, 'zh'))
   .map(file => ({ file, name: file.replace(/\.[^.]+$/, '').replace(/^\d+[-_ ]/, '') })) : [];
-writeFileSync(`${out}/index.html`, page(t, unis, { css, js, api, site, partners }));
+const other = lang === 'zh' ? 'ru' : 'zh';
+const t2 = JSON.parse(readFileSync(`content/${other}.json`, 'utf8'));
+const sw = { zh: { lang: 'zh-CN', label: '中文', title: '中文版' }, ru: { lang: 'ru', label: 'RU', title: 'Русская версия' } };
+writeFileSync(`${out}/index.html`, page(t, unis, { css, js, api, site, partners, alt: { ...sw[other], href: `${other}/` } }));
+mkdirSync(`${out}/${other}`);
+writeFileSync(`${out}/${other}/index.html`, page(t2, unis, { css, js, api, site, partners, base: '../', alt: { ...sw[lang], href: '../' } }));
 writeFileSync(`${out}/404.html`, readFileSync('src/404.html', 'utf8').replace('__CSS__', css));
 cpSync('src/img', `${out}/img`, { recursive: true });
 for (const f of ['favicon.png', 'apple-touch-icon.png', 'og.png', 'robots.txt']) if (existsSync(`src/${f}`)) copyFileSync(`src/${f}`, `${out}/${f}`);
-console.log(`built ${out}/ (${lang}, api=${api || 'preview'})`);
+console.log(`built ${out}/ (${lang}, ${other} in /${other}/, api=${api || 'preview'})`);
