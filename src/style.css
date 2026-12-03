@@ -246,7 +246,11 @@ body.locked{overflow:hidden}
 @media(hover:hover){.pstrip.run:hover .plogos{animation-play-state:paused}}
 @keyframes marquee{to{transform:translate3d(calc(-1 * var(--shift,50%)),0,0)}}
 @media(min-width:760px){.plogo{height:128px;width:256px}.plogo img{max-height:68px;max-width:200px}}
-@media(prefers-reduced-motion:reduce){.pstrip.run .plogos{animation:none!important}}
+/* while they fit, the logos fill the row; more partners later turn it into the moving strip */
+.pstrip:not(.run) .plogos{width:auto}
+.pstrip:not(.run) .plogo{flex:1 0 220px;max-width:380px}
+/* no motion: wrap the logos into a centered grid instead of a strip */
+@media(prefers-reduced-motion:reduce){.pstrip{overflow:visible}.plogos{width:auto;flex-wrap:wrap;justify-content:center}.plogo{width:calc(50% - 7px);max-width:256px}}
 /* 404 */
 .nf{min-height:100vh;min-height:100dvh;background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:28px;padding:32px max(20px,env(safe-area-inset-left,0px))}
 .nf h1{font-size:clamp(28px,6vw,48px);line-height:1.15}

@@ -98,7 +98,7 @@
       strip.classList.remove('run');
       var items = $$('.plogo', row), gap = parseFloat(getComputedStyle(row).columnGap) || 0;
       var w = items.reduce(function (s, li) { return s + li.offsetWidth + gap; }, 0);
-      if (still || w - gap <= strip.clientWidth) return;
+      if (still || row.scrollWidth <= strip.clientWidth + 1) return; // they fit: keep the still row
       items.forEach(function (li) {
         var c = li.cloneNode(true);
         c.setAttribute('data-copy', ''); c.setAttribute('aria-hidden', 'true');
