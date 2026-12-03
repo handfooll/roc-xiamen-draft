@@ -80,13 +80,38 @@
         io.unobserve(e.target);
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    $$('.sec h2, .why h2, .prog, .why li, .filters, .steps li, .formbox').forEach(function (el) {
+    $$('.sec h2, .why h2, .prog, .why li, .filters, .steps li, .pstrip, .formbox').forEach(function (el) {
       if (el.closest('.modal') || el.getBoundingClientRect().top < innerHeight) return;
       var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
       el.style.setProperty('--i', Math.min(sib, 5));
       el.classList.add('pre', 'rise');
       io.observe(el);
     });
+  }
+
+  /* partner logos: a still row while they fit, a slow endless strip once they don't */
+  var strip = $('.pstrip');
+  if (strip) {
+    var row = $('.plogos', strip), still = matchMedia('(prefers-reduced-motion: reduce)').matches, timer;
+    var fit = function () {
+      $$('[data-copy]', row).forEach(function (li) { li.remove(); });
+      strip.classList.remove('run');
+      var items = $$('.plogo', row), gap = parseFloat(getComputedStyle(row).columnGap) || 0;
+      var w = items.reduce(function (s, li) { return s + li.offsetWidth + gap; }, 0);
+      if (still || w - gap <= strip.clientWidth) return;
+      items.forEach(function (li) {
+        var c = li.cloneNode(true);
+        c.setAttribute('data-copy', ''); c.setAttribute('aria-hidden', 'true');
+        $('img', c).alt = '';
+        row.appendChild(c);
+      });
+      row.style.setProperty('--shift', w + 'px');
+      row.style.setProperty('--dur', Math.max(w / 38, 12) + 's');
+      strip.classList.add('run');
+    };
+    fit();
+    addEventListener('load', fit);
+    addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(fit, 200); });
   }
 
   /* lead forms */
@@ -134,7 +159,7 @@
         form.reset(); form.hidden = false; $('.ok', box).hidden = true; status.hidden = true; started = Date.now();
         $$('.fld', form).forEach(function (f) { f.classList.remove('bad'); });
         var sel = form.direction, picked = $('.picked', box);
-        if (picked) picked.textContent = dir ? (dir.indexOf(':') > 0 && dir.indexOf(':') < 6 ? dir : form.getAttribute('data-picked') + dir) : '';
+        if (picked) picked.textContent = dir ? (/^[^:：]{1,5}[:：]/.test(dir) ? dir : form.getAttribute('data-picked') + dir) : '';
         sel.closest('.fld').hidden = !!dir; // the chip above already shows the choice
         var lab = $('label[data-default]', form);
         lab.textContent = (label || lab.getAttribute('data-default')) + ' *';

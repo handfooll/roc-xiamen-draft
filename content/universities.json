@@ -1,440 +1,540 @@
 [
-{
-"ru": "Всероссийская академия внешней торговли",
-"short": "ВАВТ",
-"city": [
-"moscow"
-],
-"profile": "econ",
-"logo": "u01",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Высшая школа экономики",
-"short": "ВШЭ",
-"city": [
-"moscow",
-"spb"
-],
-"profile": "econ",
-"top": true,
-"zh": "俄罗斯高等经济大学",
-"en": "HSE University",
-"logo": "u02",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Московский авиационный институт",
-"short": "МАИ",
-"city": [
-"moscow"
-],
-"profile": "eng",
-"logo": "u03",
-"lw": 100,
-"lh": 96
-},
-{
-"ru": "Московский государственный институт международных отношений",
-"short": "МГИМО",
-"city": [
-"moscow"
-],
-"profile": "econ",
-"top": true,
-"zh": "莫斯科国立国际关系学院",
-"en": "MGIMO University",
-"logo": "u04",
-"lw": 116,
-"lh": 96
-},
-{
-"ru": "Московский государственный энергетический институт",
-"short": "МЭИ",
-"city": [
-"moscow"
-],
-"profile": "eng",
-"logo": "u05",
-"lw": 213,
-"lh": 96
-},
-{
-"ru": "Московский политехнический университет (Московский Политех)",
-"city": [
-"moscow"
-],
-"profile": "eng",
-"logo": "u06",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Российский национальный исследовательский медицинский университет имени Н. И. Пирогова",
-"short": "РНИМУ им. Н. И. Пирогова",
-"city": [
-"moscow"
-],
-"profile": "med",
-"top": true,
-"logo": "u07",
-"lw": 88,
-"lh": 96
-},
-{
-"ru": "РУДН",
-"city": [
-"moscow"
-],
-"profile": "classic",
-"top": true,
-"logo": "u08",
-"lw": 240,
-"lh": 61
-},
-{
-"ru": "Университет науки и технологий МИСИС",
-"short": "МИСИС",
-"city": [
-"moscow"
-],
-"profile": "eng",
-"top": true,
-"logo": "u09",
-"lw": 240,
-"lh": 95
-},
-{
-"ru": "Международный университет «ОМНИС»",
-"city": [
-"moscow"
-],
-"profile": "classic",
-"logo": "u10",
-"lw": 234,
-"lh": 96
-},
-{
-"ru": "Финансовый Университет",
-"short": "Финуниверситет",
-"city": [
-"moscow"
-],
-"profile": "econ",
-"logo": "u11",
-"lw": 240,
-"lh": 76
-},
-{
-"ru": "Инновационный университет имени В.Г. Тимирясова",
-"city": [
-"kazan"
-],
-"profile": "econ",
-"logo": "u12",
-"lw": 155,
-"lh": 96
-},
-{
-"ru": "Казанская государственная медицинская академия",
-"short": "КГМА",
-"city": [
-"kazan"
-],
-"profile": "med",
-"logo": "u13",
-"lw": 192,
-"lh": 96
-},
-{
-"ru": "Казанский государственный аграрный университет",
-"city": [
-"kazan"
-],
-"profile": "agro",
-"logo": "u14",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Казанский государственный архитектурно-строительный университет",
-"city": [
-"kazan"
-],
-"profile": "eng",
-"logo": "u15",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Казанский государственный медицинский университет",
-"short": "КГМУ",
-"city": [
-"kazan"
-],
-"profile": "med",
-"logo": "u16",
-"lw": 240,
-"lh": 49
-},
-{
-"ru": "Казанский государственный энергетический университет",
-"city": [
-"kazan"
-],
-"profile": "eng",
-"logo": "u17",
-"lw": 240,
-"lh": 70
-},
-{
-"ru": "Казанский национальный исследовательский технический университет им. А.Н. Туполева",
-"short": "КНИТУ-КАИ",
-"city": [
-"kazan"
-],
-"profile": "eng",
-"logo": "u18",
-"lw": 231,
-"lh": 96
-},
-{
-"ru": "Казанский федеральный (приволжский) университет",
-"short": "КФУ",
-"city": [
-"kazan"
-],
-"profile": "classic",
-"top": true,
-"note": "Филиалы: Казань, Каир (Египет), Джизак (Узбекистан)",
-"logo": "u19",
-"lw": 240,
-"lh": 32
-},
-{
-"ru": "Сибирский государственный университет инженерии и биотехнологий",
-"city": [
-"nsk"
-],
-"profile": "agro",
-"logo": "u20",
-"lw": 240,
-"lh": 53
-},
-{
-"ru": "Новосибирский государственный педагогический университет",
-"city": [
-"nsk"
-],
-"profile": "agro",
-"logo": "u21",
-"lw": 128,
-"lh": 96
-},
-{
-"ru": "Новосибирский государственный университет архитектуры, дизайна и искусств имени А.Д. Крячкова",
-"city": [
-"nsk"
-],
-"profile": "agro",
-"logo": "u22",
-"lw": 194,
-"lh": 96
-},
-{
-"ru": "Новосибирский национальный исследовательский государственный университет",
-"short": "НГУ",
-"city": [
-"nsk"
-],
-"profile": "classic",
-"top": true,
-"logo": "u23",
-"lw": 240,
-"lh": 73
-},
-{
-"ru": "Санкт-Петербургский государственный аграрный университет",
-"city": [
-"spb"
-],
-"profile": "agro",
-"logo": "u24",
-"lw": 108,
-"lh": 96
-},
-{
-"ru": "Санкт-Петербургский государственный университет",
-"short": "СПбГУ",
-"city": [
-"spb"
-],
-"profile": "classic",
-"top": true,
-"logo": "u25",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Санкт-Петербургский государственный университет ветеринарной медицины",
-"short": "СПбГУВМ",
-"city": [
-"spb"
-],
-"profile": "med",
-"logo": "u26",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Дальневосточный федеральный университет",
-"short": "ДВФУ",
-"city": [
-"vlad"
-],
-"profile": "classic",
-"top": true,
-"logo": "u27",
-"lw": 240,
-"lh": 47
-},
-{
-"ru": "Тихоокеанский государственный медицинский университет",
-"short": "ТГМУ",
-"city": [
-"vlad"
-],
-"profile": "med",
-"logo": "u28",
-"lw": 240,
-"lh": 51
-},
-{
-"ru": "Ивановский государственный медицинский университет",
-"short": "ИвГМУ",
-"city": [
-"other"
-],
-"place": "Иваново",
-"profile": "med",
-"logo": "u29",
-"lw": 240,
-"lh": 49
-},
-{
-"ru": "Ивановский государственный энергетический университет имени В. И. Ленина",
-"city": [
-"other"
-],
-"place": "Иваново",
-"profile": "eng",
-"logo": "u30",
-"lw": 240,
-"lh": 37
-},
-{
-"ru": "Омский государственный медицинский университет",
-"short": "ОмГМУ",
-"city": [
-"other"
-],
-"place": "Омск",
-"profile": "med",
-"logo": "u31",
-"lw": 95,
-"lh": 96
-},
-{
-"ru": "Омский государственный университет имени Ф.М. Достоевского",
-"city": [
-"other"
-],
-"place": "Омск",
-"profile": "classic",
-"logo": "u32",
-"lw": 240,
-"lh": 79
-},
-{
-"ru": "Северный государственный медицинский университет",
-"short": "СГМУ",
-"city": [
-"other"
-],
-"profile": "med",
-"place": "Архангельск",
-"logo": "u33",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Вологодская государственная молочнохозяйственная академия",
-"city": [
-"other"
-],
-"place": "Вологда",
-"profile": "agro",
-"logo": "u34",
-"lw": 240,
-"lh": 33
-},
-{
-"ru": "Майкопский государственный технологический университет",
-"city": [
-"other"
-],
-"place": "Майкоп",
-"profile": "eng",
-"logo": "u35",
-"lw": 240,
-"lh": 84
-},
-{
-"ru": "Приволжский исследовательский медицинский университет",
-"short": "ПИМУ",
-"city": [
-"other"
-],
-"place": "Нижний Новгород",
-"profile": "med",
-"logo": "u36",
-"lw": 224,
-"lh": 96
-},
-{
-"ru": "Севастопольский государственный университет",
-"city": [
-"other"
-],
-"place": "Севастополь",
-"profile": "classic",
-"logo": "u37",
-"lw": 96,
-"lh": 96
-},
-{
-"ru": "Тамбовский государственный технический университет",
-"city": [
-"other"
-],
-"place": "Тамбов",
-"profile": "eng",
-"logo": "u38",
-"lw": 149,
-"lh": 96
-},
-{
-"ru": "Читинская государственная медицинская академия",
-"short": "ЧГМА",
-"city": [
-"other"
-],
-"place": "Чита",
-"profile": "med",
-"logo": "u39",
-"lw": 98,
-"lh": 96
-}
+ {
+  "ru": "Университет «Синергия»",
+  "short": "Синергия",
+  "city": [
+   "moscow"
+  ],
+  "profile": "classic",
+  "zh": "莫斯科协同大学",
+  "en": "Synergy University",
+  "logo": "u40",
+  "lw": 480,
+  "lh": 60,
+  "top": true
+ },
+ {
+  "ru": "Всероссийская академия внешней торговли",
+  "short": "ВАВТ",
+  "city": [
+   "moscow"
+  ],
+  "profile": "econ",
+  "logo": "u01",
+  "lw": 96,
+  "lh": 96,
+  "zh": "全俄对外贸易学院",
+  "en": "Russian Foreign Trade Academy"
+ },
+ {
+  "ru": "Высшая школа экономики",
+  "short": "ВШЭ",
+  "city": [
+   "moscow",
+   "spb"
+  ],
+  "profile": "econ",
+  "zh": "俄罗斯高等经济大学",
+  "en": "HSE University",
+  "logo": "u02",
+  "lw": 96,
+  "lh": 96,
+  "place_zh": "莫斯科、圣彼得堡",
+  "top": true
+ },
+ {
+  "ru": "Московский авиационный институт",
+  "short": "МАИ",
+  "city": [
+   "moscow"
+  ],
+  "profile": "eng",
+  "logo": "u03",
+  "lw": 100,
+  "lh": 96,
+  "zh": "莫斯科航空学院",
+  "en": "Moscow Aviation Institute"
+ },
+ {
+  "ru": "Московский государственный институт международных отношений",
+  "short": "МГИМО",
+  "city": [
+   "moscow"
+  ],
+  "profile": "econ",
+  "zh": "莫斯科国立国际关系学院",
+  "en": "MGIMO University",
+  "logo": "u04",
+  "lw": 116,
+  "lh": 96,
+  "top": true
+ },
+ {
+  "ru": "Московский государственный энергетический институт",
+  "short": "МЭИ",
+  "city": [
+   "moscow"
+  ],
+  "profile": "eng",
+  "logo": "u05",
+  "lw": 213,
+  "lh": 96,
+  "zh": "莫斯科国立动力学院",
+  "en": "National Research University \"MPEI\""
+ },
+ {
+  "ru": "Московский политехнический университет (Московский Политех)",
+  "city": [
+   "moscow"
+  ],
+  "profile": "eng",
+  "logo": "u06",
+  "lw": 96,
+  "lh": 96,
+  "zh": "莫斯科理工大学",
+  "en": "Moscow Polytechnic University"
+ },
+ {
+  "ru": "Российский национальный исследовательский медицинский университет имени Н. И. Пирогова",
+  "short": "РНИМУ им. Н. И. Пирогова",
+  "city": [
+   "moscow"
+  ],
+  "profile": "med",
+  "logo": "u07",
+  "lw": 88,
+  "lh": 96,
+  "zh": "俄罗斯国立皮罗戈夫研究型医科大学",
+  "en": "Pirogov Russian National Research Medical University",
+  "top": true
+ },
+ {
+  "ru": "РУДН",
+  "city": [
+   "moscow"
+  ],
+  "profile": "classic",
+  "logo": "u08",
+  "lw": 240,
+  "lh": 61,
+  "zh": "俄罗斯人民友谊大学",
+  "en": "RUDN University",
+  "top": true
+ },
+ {
+  "ru": "Университет науки и технологий МИСИС",
+  "short": "МИСИС",
+  "city": [
+   "moscow"
+  ],
+  "profile": "eng",
+  "logo": "u09",
+  "lw": 240,
+  "lh": 95,
+  "zh": "俄罗斯国家研究型技术大学",
+  "en": "National University of Science and Technology MISIS"
+ },
+ {
+  "ru": "Международный университет «ОМНИС»",
+  "city": [
+   "moscow"
+  ],
+  "profile": "classic",
+  "logo": "u10",
+  "lw": 234,
+  "lh": 96,
+  "zh": "OMNIS 国际大学",
+  "en": "International University \"OMNIS\""
+ },
+ {
+  "ru": "Финансовый Университет",
+  "short": "Финуниверситет",
+  "city": [
+   "moscow"
+  ],
+  "profile": "econ",
+  "logo": "u11",
+  "lw": 240,
+  "lh": 76,
+  "zh": "俄罗斯联邦政府财政金融大学",
+  "en": "Financial University under the Government of the Russian Federation"
+ },
+ {
+  "ru": "Инновационный университет имени В.Г. Тимирясова",
+  "city": [
+   "kazan"
+  ],
+  "profile": "econ",
+  "logo": "u12",
+  "lw": 155,
+  "lh": 96,
+  "zh": "喀山季米里亚索夫创新大学",
+  "en": "Kazan Innovative University named after V.G. Timiryasov"
+ },
+ {
+  "ru": "Казанская государственная медицинская академия",
+  "short": "КГМА",
+  "city": [
+   "kazan"
+  ],
+  "profile": "med",
+  "logo": "u13",
+  "lw": 192,
+  "lh": 96,
+  "zh": "喀山国立医学科学院",
+  "en": "Kazan State Medical Academy"
+ },
+ {
+  "ru": "Казанский государственный аграрный университет",
+  "city": [
+   "kazan"
+  ],
+  "profile": "agro",
+  "logo": "u14",
+  "lw": 96,
+  "lh": 96,
+  "zh": "喀山国立农业大学",
+  "en": "Kazan State Agrarian University"
+ },
+ {
+  "ru": "Казанский государственный архитектурно-строительный университет",
+  "city": [
+   "kazan"
+  ],
+  "profile": "eng",
+  "logo": "u15",
+  "lw": 96,
+  "lh": 96,
+  "zh": "喀山国立建筑与工程大学",
+  "en": "Kazan State University of Architecture and Engineering"
+ },
+ {
+  "ru": "Казанский государственный медицинский университет",
+  "short": "КГМУ",
+  "city": [
+   "kazan"
+  ],
+  "profile": "med",
+  "logo": "u16",
+  "lw": 240,
+  "lh": 49,
+  "zh": "喀山国立医科大学",
+  "en": "Kazan State Medical University"
+ },
+ {
+  "ru": "Казанский государственный энергетический университет",
+  "city": [
+   "kazan"
+  ],
+  "profile": "eng",
+  "logo": "u17",
+  "lw": 240,
+  "lh": 70,
+  "zh": "喀山国立动力工程大学",
+  "en": "Kazan State Power Engineering University"
+ },
+ {
+  "ru": "Казанский национальный исследовательский технический университет им. А.Н. Туполева",
+  "short": "КНИТУ-КАИ",
+  "city": [
+   "kazan"
+  ],
+  "profile": "eng",
+  "logo": "u18",
+  "lw": 231,
+  "lh": 96,
+  "zh": "喀山国立研究型技术大学（图波列夫大学）",
+  "en": "Kazan National Research Technical University named after A.N. Tupolev (KAI)"
+ },
+ {
+  "ru": "Казанский федеральный (приволжский) университет",
+  "short": "КФУ",
+  "city": [
+   "kazan"
+  ],
+  "profile": "classic",
+  "note": "Филиалы: Казань, Каир (Египет), Джизак (Узбекистан)",
+  "logo": "u19",
+  "lw": 240,
+  "lh": 32,
+  "zh": "喀山联邦大学",
+  "en": "Kazan Federal University",
+  "note_zh": "分校：喀山、开罗（埃及）、吉扎克（乌兹别克斯坦）",
+  "top": true
+ },
+ {
+  "ru": "Сибирский государственный университет инженерии и биотехнологий",
+  "city": [
+   "nsk"
+  ],
+  "profile": "agro",
+  "logo": "u20",
+  "lw": 240,
+  "lh": 53,
+  "zh": "西伯利亚工程与生物技术国立大学",
+  "en": "Siberian State University of Engineering and Biotechnology"
+ },
+ {
+  "ru": "Новосибирский государственный педагогический университет",
+  "city": [
+   "nsk"
+  ],
+  "profile": "classic",
+  "logo": "u21",
+  "lw": 128,
+  "lh": 96,
+  "zh": "新西伯利亚国立师范大学",
+  "en": "Novosibirsk State Pedagogical University"
+ },
+ {
+  "ru": "Новосибирский государственный университет архитектуры, дизайна и искусств имени А.Д. Крячкова",
+  "city": [
+   "nsk"
+  ],
+  "profile": "eng",
+  "logo": "u22",
+  "lw": 194,
+  "lh": 96,
+  "zh": "新西伯利亚国立建筑、设计与艺术大学",
+  "en": "Novosibirsk State University of Architecture, Design and Arts named after A.D. Kryachkov"
+ },
+ {
+  "ru": "Новосибирский национальный исследовательский государственный университет",
+  "short": "НГУ",
+  "city": [
+   "nsk"
+  ],
+  "profile": "classic",
+  "logo": "u23",
+  "lw": 240,
+  "lh": 73,
+  "zh": "新西伯利亚国立大学",
+  "en": "Novosibirsk State University",
+  "top": true
+ },
+ {
+  "ru": "Санкт-Петербургский государственный аграрный университет",
+  "city": [
+   "spb"
+  ],
+  "profile": "agro",
+  "logo": "u24",
+  "lw": 108,
+  "lh": 96,
+  "zh": "圣彼得堡国立农业大学",
+  "en": "Saint Petersburg State Agrarian University"
+ },
+ {
+  "ru": "Санкт-Петербургский государственный университет",
+  "short": "СПбГУ",
+  "city": [
+   "spb"
+  ],
+  "profile": "classic",
+  "logo": "u25",
+  "lw": 96,
+  "lh": 96,
+  "zh": "圣彼得堡国立大学",
+  "en": "St. Petersburg University",
+  "top": true
+ },
+ {
+  "ru": "Санкт-Петербургский государственный университет ветеринарной медицины",
+  "short": "СПбГУВМ",
+  "city": [
+   "spb"
+  ],
+  "profile": "med",
+  "logo": "u26",
+  "lw": 96,
+  "lh": 96,
+  "zh": "圣彼得堡国立兽医大学",
+  "en": "Saint Petersburg State University of Veterinary Medicine"
+ },
+ {
+  "ru": "Дальневосточный федеральный университет",
+  "short": "ДВФУ",
+  "city": [
+   "vlad"
+  ],
+  "profile": "classic",
+  "logo": "u27",
+  "lw": 240,
+  "lh": 47,
+  "zh": "远东联邦大学",
+  "en": "Far Eastern Federal University",
+  "top": true
+ },
+ {
+  "ru": "Тихоокеанский государственный медицинский университет",
+  "short": "ТГМУ",
+  "city": [
+   "vlad"
+  ],
+  "profile": "med",
+  "logo": "u28",
+  "lw": 240,
+  "lh": 51,
+  "zh": "太平洋国立医科大学",
+  "en": "Pacific State Medical University"
+ },
+ {
+  "ru": "Ивановский государственный медицинский университет",
+  "short": "ИвГМУ",
+  "city": [
+   "other"
+  ],
+  "place": "Иваново",
+  "profile": "med",
+  "logo": "u29",
+  "lw": 240,
+  "lh": 49,
+  "zh": "伊万诺沃国立医学科学院",
+  "en": "Ivanovo State Medical University",
+  "place_zh": "伊万诺沃"
+ },
+ {
+  "ru": "Ивановский государственный энергетический университет имени В. И. Ленина",
+  "city": [
+   "other"
+  ],
+  "place": "Иваново",
+  "profile": "eng",
+  "logo": "u30",
+  "lw": 240,
+  "lh": 37,
+  "zh": "伊万诺沃国立动力工程大学",
+  "en": "Ivanovo State Power Engineering University",
+  "place_zh": "伊万诺沃"
+ },
+ {
+  "ru": "Омский государственный медицинский университет",
+  "short": "ОмГМУ",
+  "city": [
+   "other"
+  ],
+  "place": "Омск",
+  "profile": "med",
+  "logo": "u31",
+  "lw": 95,
+  "lh": 96,
+  "zh": "鄂木斯克国立医科大学",
+  "en": "Omsk State Medical University",
+  "place_zh": "鄂木斯克"
+ },
+ {
+  "ru": "Омский государственный университет имени Ф.М. Достоевского",
+  "city": [
+   "other"
+  ],
+  "place": "Омск",
+  "profile": "classic",
+  "logo": "u32",
+  "lw": 240,
+  "lh": 79,
+  "zh": "鄂木斯克国立大学",
+  "en": "Dostoevsky Omsk State University",
+  "place_zh": "鄂木斯克"
+ },
+ {
+  "ru": "Северный государственный медицинский университет",
+  "short": "СГМУ",
+  "city": [
+   "other"
+  ],
+  "profile": "med",
+  "place": "Архангельск",
+  "logo": "u33",
+  "lw": 96,
+  "lh": 96,
+  "zh": "北方国立医科大学",
+  "en": "Northern State Medical University",
+  "place_zh": "阿尔汉格尔斯克"
+ },
+ {
+  "ru": "Вологодская государственная молочнохозяйственная академия",
+  "city": [
+   "other"
+  ],
+  "place": "Вологда",
+  "profile": "agro",
+  "logo": "u34",
+  "lw": 240,
+  "lh": 33,
+  "zh": "沃洛格达国立乳业学院",
+  "en": "Vologda State Dairy Farming Academy",
+  "place_zh": "沃洛格达"
+ },
+ {
+  "ru": "Майкопский государственный технологический университет",
+  "city": [
+   "other"
+  ],
+  "place": "Майкоп",
+  "profile": "eng",
+  "logo": "u35",
+  "lw": 240,
+  "lh": 84,
+  "zh": "迈科普国立技术大学",
+  "en": "Maykop State Technological University",
+  "place_zh": "迈科普"
+ },
+ {
+  "ru": "Приволжский исследовательский медицинский университет",
+  "short": "ПИМУ",
+  "city": [
+   "other"
+  ],
+  "place": "Нижний Новгород",
+  "profile": "med",
+  "logo": "u36",
+  "lw": 224,
+  "lh": 96,
+  "zh": "伏尔加研究型医科大学",
+  "en": "Privolzhsky Research Medical University",
+  "place_zh": "下诺夫哥罗德"
+ },
+ {
+  "ru": "Севастопольский государственный университет",
+  "city": [
+   "other"
+  ],
+  "place": "Севастополь",
+  "profile": "classic",
+  "logo": "u37",
+  "lw": 96,
+  "lh": 96,
+  "zh": "塞瓦斯托波尔国立大学",
+  "en": "Sevastopol State University",
+  "place_zh": "塞瓦斯托波尔"
+ },
+ {
+  "ru": "Тамбовский государственный технический университет",
+  "city": [
+   "other"
+  ],
+  "place": "Тамбов",
+  "profile": "eng",
+  "logo": "u38",
+  "lw": 149,
+  "lh": 96,
+  "zh": "坦波夫国立技术大学",
+  "en": "Tambov State Technical University",
+  "place_zh": "坦波夫"
+ },
+ {
+  "ru": "Читинская государственная медицинская академия",
+  "short": "ЧГМА",
+  "city": [
+   "other"
+  ],
+  "place": "Чита",
+  "profile": "med",
+  "logo": "u39",
+  "lw": 98,
+  "lh": 96,
+  "zh": "赤塔国立医学院",
+  "en": "Chita State Medical Academy",
+  "place_zh": "赤塔"
+ }
 ]

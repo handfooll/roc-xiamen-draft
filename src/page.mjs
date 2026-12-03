@@ -9,7 +9,8 @@ const skyline = `<svg class="line" viewBox="0 -14 420 116" fill="none" stroke-li
 <path class="star" d="M218 -8l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/>
 </svg>`;
 
-export function page(t, unis, { css, js, api, site = '' }) {
+export function page(t, unis, { css, js, api, site = '', partners = [] }) {
+  const zh = t.lang !== 'ru';
   esc = t.lang === 'ru' ? s => escRaw(glue(s)) : escRaw;
   const cityName = Object.fromEntries(t.cities);
   const profName = Object.fromEntries(t.profiles);
@@ -18,12 +19,16 @@ export function page(t, unis, { css, js, api, site = '' }) {
   const chip = (group, [k, label], n) =>
     `<button type="button" class="chip" data-${group}="${escRaw(k)}" aria-pressed="${k === 'all'}">${esc(label)} <span>${n}</span></button>`;
   const uniCard = u => {
-    const place = u.place || u.city.map(c => cityName[c]).join(', ');
-    const dir = t.uni_dir_prefix + (u.short ? `${u.short} (${u.ru})` : u.ru);
+    const place = zh ? (u.place_zh || u.city.map(c => cityName[c]).join('、')) : (u.place || u.city.map(c => cityName[c]).join(', '));
+    const dir = t.uni_dir_prefix + (zh ? u.zh : u.short ? `${u.short} (${u.ru})` : u.ru);
+    const note = zh ? u.note_zh : u.note;
+    const logo = u.logo
+      ? `<img src="img/${escRaw(u.logo)}.webp" width="${+u.lw / 2}" height="${+u.lh / 2}" loading="lazy" decoding="async" alt="">`
+      : `<span class="ulogo-txt" lang="en">${escRaw(u.en)}</span>`;
     return `<li class="uni" data-city="${escRaw(u.city.join(' '))}" data-profile="${escRaw(u.profile || '')}"${u.top ? ' data-top' : ''}>
-<div class="ulogo"><img src="img/${escRaw(u.logo)}.webp" width="${+u.lw / 2}" height="${+u.lh / 2}" loading="lazy" decoding="async" alt=""></div>
+<div class="ulogo">${logo}</div>
 ${u.zh ? `<h3 class="zh" lang="zh-CN">${escRaw(u.zh)}</h3>\n<p class="en" lang="en">${escRaw(u.en)}</p>` : `<h3>${esc(u.ru)}</h3>`}
-<p class="meta">${esc(place)}${u.profile ? ' · ' + esc(profName[u.profile]) : ''}</p>${u.note ? `\n<p class="meta">${esc(u.note)}</p>` : ''}
+<p class="meta">${esc(place)}${u.profile ? ' · ' + esc(profName[u.profile]) : ''}</p>${note ? `\n<p class="meta">${esc(note)}</p>` : ''}
 <button type="button" class="btn ghost sm" data-open="${escRaw(dir)}">${esc(t.uni_cta)}</button>
 </li>`;
   };
@@ -116,7 +121,14 @@ ${t.tabs.map(tab => `<div class="panel" role="tabpanel" id="panel-${escRaw(tab.i
 </div>
 </section>
 
-<section class="sec contact" id="contact" aria-labelledby="form-h">
+${partners.length && t.partners_h ? `<section class="sec partners" id="partners" aria-labelledby="partners-h">
+<div class="wrap">
+<h2 id="partners-h">${esc(t.partners_h)}</h2>
+<div class="pstrip"><ul class="plogos">${partners.map(p => `<li class="plogo"><img src="img/partners/${escRaw(encodeURIComponent(p.file))}" alt="${escRaw(p.name)}" title="${escRaw(p.name)}" loading="lazy" decoding="async"></li>`).join('')}</ul></div>
+</div>
+</section>
+
+` : ''}<section class="sec contact" id="contact" aria-labelledby="form-h">
 <div class="wrap">
 <div class="formbox" id="formbox">
 <h2 id="form-h">${esc(t.form_h)}</h2>

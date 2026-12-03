@@ -1,12 +1,12 @@
 // Usage: node build.mjs            -> dist/ preview (form does not send)
 //        API=/api/lead node build.mjs -> dist/ for the server
-import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, cpSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { page } from './src/page.mjs';
 
 const out = 'dist';
 const api = process.env.API || '';
-const lang = process.env.LANG_MAIN || 'ru';
+const lang = process.env.LANG_MAIN || 'zh';
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out);
 
@@ -22,7 +22,12 @@ const t = JSON.parse(readFileSync(`content/${lang}.json`, 'utf8'));
 const unis = JSON.parse(readFileSync('content/universities.json', 'utf8'));
 
 const site = process.env.SITE_URL || ''; // e.g. https://example.com/ so chat apps can load og.png
-writeFileSync(`${out}/index.html`, page(t, unis, { css, js, api, site }));
+// partner logos: every image in src/img/partners/ is shown, sorted by file name;
+// the name (without an optional "01-" order prefix) becomes the alt text
+const pdir = 'src/img/partners';
+const partners = existsSync(pdir) ? readdirSync(pdir).filter(f => /\.(webp|png|jpe?g|svg)$/i.test(f)).sort((a, b) => a.localeCompare(b, 'zh'))
+  .map(file => ({ file, name: file.replace(/\.[^.]+$/, '').replace(/^\d+[-_ ]/, '') })) : [];
+writeFileSync(`${out}/index.html`, page(t, unis, { css, js, api, site, partners }));
 writeFileSync(`${out}/404.html`, readFileSync('src/404.html', 'utf8').replace('__CSS__', css));
 cpSync('src/img', `${out}/img`, { recursive: true });
 for (const f of ['favicon.png', 'apple-touch-icon.png', 'og.png', 'robots.txt']) if (existsSync(`src/${f}`)) copyFileSync(`src/${f}`, `${out}/${f}`);
